@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WebTek Solution - IT Company</title>
+</head>
+<body style="margin:0; font-family:Arial, sans-serif; background:#f9f9f9;">
+
+  <!-- Header -->
+  <header style="background:#1a73e8; color:white; padding:20px; text-align:center;">
+    <h1 style="margin:0;">WebTek Solution</h1>
+    <p style="margin:5px 0;">Innovating Your Digital Future</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav style="background:#333; padding:10px; text-align:center;">
+    <a href="#about" style="color:white; margin:0 15px; text-decoration:none;">About</a>
+    <a href="#services" style="color:white; margin:0 15px; text-decoration:none;">Services</a>
+    <a href="#contact" style="color:white; margin:0 15px; text-decoration:none;">Contact</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section style="padding:50px; text-align:center; background:#e3f2fd;">
+    <h2 style="font-size:2em;">Your Trusted IT Partner</h2>
+    <p>We deliver scalable and innovative solutions for web, mobile, and enterprise platforms.</p>
+    <button onclick="showAlert()" style="padding:10px 20px; background:#1a73e8; color:white; border:none; cursor:pointer; border-radius:5px;">Get Started</button>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" style="padding:50px; text-align:center;">
+    <h2>About Us</h2>
+    <p style="max-width:700px; margin:auto; line-height:1.6;">
+      WebTek Solution is a leading IT services company providing full-stack development,
+      cloud solutions, and AI-powered applications. Our mission is to empower businesses with
+      technology-driven growth.
+    </p>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" style="padding:50px; background:#f1f1f1; text-align:center;">
+    <h2>Our Services</h2>
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; margin-top:30px;">
+      <div style="background:white; padding:20px; margin:10px; width:250px; border-radius:8px; box-shadow:0 0 10px rgba(0,0,0,0.1);">
+        <h3>Web Development</h3>
+        <p>Modern, responsive websites built with latest technologies.</p>
+      </div>
+      <div style="background:white; padding:20px; margin:10px; width:250px; border-radius:8px; box-shadow:0 0 10px rgba(0,0,0,0.1);">
+        <h3>Mobile Apps</h3>
+        <p>Cross-platform mobile solutions for Android & iOS.</p>
+      </div>
+      <div style="background:white; padding:20px; margin:10px; width:250px; border-radius:8px; box-shadow:0 0 10px rgba(0,0,0,0.1);">
+        <h3>Cloud Solutions</h3>
+        <p>Scalable cloud platforms for businesses of all sizes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" style="padding:50px; text-align:center;">
+    <h2>Contact Us</h2>
+    <form onsubmit="return handleSubmit(event)" style="max-width:400px; margin:auto; text-align:left;">
+      <label>Name</label><br>
+      <input type="text" id="name" style="width:100%; padding:8px; margin:10px 0;"><br>
+      
+      <label>Email</label><br>
+      <input type="email" id="email" style="width:100%; padding:8px; margin:10px 0;"><br>
+      
+      <label>Message</label><br>
+      <textarea id="message" rows="4" style="width:100%; padding:8px; margin:10px 0;"></textarea><br>
+      
+      <button type="submit" style="padding:10px 20px; background:#1a73e8; color:white; border:none; border-radius:5px; cursor:pointer;">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer style="background:#333; color:white; text-align:center; padding:15px; margin-top:20px;">
+    <p>&copy; 2025 WebTek Solution | All Rights Reserved</p>
+  </footer>
+
+  <!-- Inline JavaScript -->
+  <script>
+    function showAlert() {
+      alert("Welcome to WebTek Solution! Let's build something amazing together.");
+    }
+
+    function handleSubmit(event) {
+      event.preventDefault();
+      let name = document.getElementById("name").value;
+      let email = document.getElementById("email").value;
+      let message = document.getElementById("message").value;
+
+      if(name && email && message){
+        alert("Thank you " + name + "! Your message has been received.");
+      } else {
+        alert("Please fill in all fields before submitting.");
+      }
+    }
+  </script>
+
+</body>
+</html>
